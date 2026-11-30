@@ -45,6 +45,7 @@ PRODUCTS = {
         "manuais": [
             ("link-de-pagamento",               "Link de pagamento", 1125, 1125, 1157),
             ("melhor-condicao",                 "Melhor condição", 1125, 1125, 1157),
+            ("offline-e-sincronizacao",         "Modo offline e sincronização", 1125, 1125, 1157),
         ],
     },
     "gerencial": {
@@ -69,6 +70,10 @@ DOWNLOADS = {
     "vendas/melhor-condicao": [
         ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
          "/vendas/pdf/manual-melhor-condicao.pdf"),
+    ],
+    "vendas/offline-e-sincronizacao": [
+        ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
+         "/vendas/pdf/manual-offline-e-sincronizacao.pdf"),
     ],
     "gerencial/metas": [
         ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
