@@ -46,6 +46,10 @@ PRODUCTS = {
             ("link-de-pagamento",               "Link de pagamento", 1125, 1125, 1157),
             ("melhor-condicao",                 "Melhor condição", 1125, 1125, 1157),
             ("offline-e-sincronizacao",         "Modo offline e sincronização", 1125, 1125, 1157),
+            ("inteligencia-objetivos-e-sugestoes", "Inteligência · Objetivos e sugestões", 1125, 1125, 1157),
+            ("inteligencia-acompanhamento-jbp",  "Inteligência · Acompanhamento JBP", 1125, 1125, 1157),
+            ("inteligencia-cotacao-agil",        "Inteligência · Cotação ágil", 1125, 1125, 1157),
+            ("inteligencia-catalogo-digital",    "Inteligência · Catálogo digital", 1125, 1125, 1157),
         ],
     },
     "gerencial": {
@@ -74,6 +78,22 @@ DOWNLOADS = {
     "vendas/offline-e-sincronizacao": [
         ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
          "/vendas/pdf/manual-offline-e-sincronizacao.pdf"),
+    ],
+    "vendas/inteligencia-objetivos-e-sugestoes": [
+        ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
+         "/vendas/pdf/manual-inteligencia-objetivos-e-sugestoes.pdf"),
+    ],
+    "vendas/inteligencia-acompanhamento-jbp": [
+        ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
+         "/vendas/pdf/manual-inteligencia-acompanhamento-jbp.pdf"),
+    ],
+    "vendas/inteligencia-cotacao-agil": [
+        ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
+         "/vendas/pdf/manual-inteligencia-cotacao-agil.pdf"),
+    ],
+    "vendas/inteligencia-catalogo-digital": [
+        ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
+         "/vendas/pdf/manual-inteligencia-catalogo-digital.pdf"),
     ],
     "gerencial/metas": [
         ("Versão completa", "Todas as etapas, os erros e as perguntas frequentes, em uma página contínua.",
